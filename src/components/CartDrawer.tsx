@@ -697,7 +697,7 @@ export function CartDrawer({
                     </span>
                   </div>
                   <div className="flex justify-between text-base font-semibold text-[#2C1E16] pt-2 border-t border-[#E3D8CA]">
-                    <span>Demo Total</span>
+                    <span>Total</span>
                     <span className="tabular-nums">
                       {formatCurrency(confirmedOrder.total)}
                     </span>
@@ -744,7 +744,7 @@ export function CartDrawer({
           <div className="px-6 py-5 border-t border-[#E3D8CA] bg-[#F2EAE0]/65">
             <button
               type="submit"
-              form="demo-checkout-form"
+              form="checkout-form"
               className="w-full py-3.5 min-h-[48px] bg-[#2C1E16] text-[#FAF6F0] text-sm font-semibold hover:bg-[#B56E2E] transition-colors cursor-pointer"
             >
               Place Order · {formatCurrency(total)}
