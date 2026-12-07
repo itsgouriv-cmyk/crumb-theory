@@ -349,7 +349,7 @@ export function CartDrawer({
 
           {step === 'checkout' && (
             <form
-              id="demo-checkout-form"
+              id="checkout-form"
               noValidate
               onSubmit={handleCheckoutSubmit}
               className="space-y-5"
