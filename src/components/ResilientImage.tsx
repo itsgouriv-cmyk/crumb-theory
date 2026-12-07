@@ -1,5 +1,43 @@
+
 import { useEffect, useState } from 'react';
 import type { CollectionType } from '../types/bakery';
+
+const imageFiles = import.meta.glob('../assets/images/*.{jpg,jpeg,png,webp}', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+}) as Record<string, string>;
+
+function resolveImage(src: string): string {
+  const requested = src
+    .split('/')
+    .pop()
+    ?.replace(/\.[^.]+$/, '')
+    .toLowerCase()
+    .split(/[^a-z0-9]+/)
+    .filter(Boolean) ?? [];
+
+  if (!requested.length) return src;
+
+  const matches = Object.entries(imageFiles)
+    .map(([path, url]) => {
+      const filename = path
+        .split('/')
+        .pop()!
+        .replace(/\.[^.]+$/, '')
+        .replace(/_\d{10,}$/, '')
+        .toLowerCase();
+
+      const tokens = filename.split(/[^a-z0-9]+/).filter(Boolean);
+      const matched = requested.filter(token => tokens.includes(token)).length;
+
+      return { url, matched, extra: tokens.length - matched };
+    })
+    .filter(item => item.matched === requested.length)
+    .sort((a, b) => a.extra - b.extra);
+
+  return matches[0]?.url || src;
+}
 
 interface ResilientImageProps {
   src: string;
@@ -87,7 +125,8 @@ export function ResilientImage({
     );
   }
 
-  const activeSrc = stage === 'fallback' && fallbackSrc ? fallbackSrc : src;
+  const originalSrc = stage === 'fallback' && fallbackSrc ? fallbackSrc : src;
+  const activeSrc = resolveImage(originalSrc);
 
   return (
     <img
