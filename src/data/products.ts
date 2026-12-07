@@ -178,20 +178,6 @@ export const PRODUCTS: Product[] = [
     ingredientsPlaceholder: 'Editable ingredient notes — confirm final recipe details before launch.',
     image: '/images/products/cookies/brookies.jpg',
   },
-  {
-    id: 'cookie-salted-caramel',
-    name: 'Salted Caramel Cookies',
-    collection: 'indulgent',
-    category: 'Cookies',
-    price: 99,
-    servingNote: 'Sold individually (1 cookie)',
-    shortDescription:
-      'Chewy bakery cookie accented with sweet-salty caramel notes. Editable placeholder description.',
-    fullDescription:
-      'Salted Caramel Cookies baked for a warm, caramelised finish. Edit full product notes in src/data/products.ts.',
-    ingredientsPlaceholder: 'Editable ingredient notes — confirm final recipe details before launch.',
-    image: '/images/products/cookies/salted-caramel-cookies.jpg',
-  },
 
   // ==========================================================================
   // INDULGENT — C. CAKES (Whole cakes with selectable weight options)
