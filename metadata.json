@@ -1,0 +1,6 @@
+{
+  "name": "Crumb Theory",
+  "description": "Small-batch home bakery crafting indulgent desserts and wholesome everyday bakes for local pickup and delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
