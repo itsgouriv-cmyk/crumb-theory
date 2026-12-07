@@ -13,6 +13,7 @@ function resolveImage(src: string): string {
     .split('/')
     .pop()
     ?.replace(/\.[^.]+$/, '')
+    .replace(/_\d{10,}$/, '')
     .toLowerCase()
     .split(/[^a-z0-9]+/)
     .filter(Boolean) ?? [];
