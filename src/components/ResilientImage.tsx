@@ -2,7 +2,7 @@
 import { useEffect, useState } from 'react';
 import type { CollectionType } from '../types/bakery';
 
-const imageFiles = import.meta.glob('../assets/images/*.{jpg,jpeg,png,webp}', {
+const imageFiles = import.meta.glob('../assets/images/**/*.{jpg,jpeg,png,webp}', {
   eager: true,
   query: '?url',
   import: 'default',
