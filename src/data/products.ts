@@ -42,7 +42,7 @@ export const PRODUCTS: Product[] = [
     fullDescription:
       'Classic Chocolate Fudge brownie prepared in small batches as part of our Indulgent menu. Update this description once final recipe notes and allergen details are confirmed.',
     ingredientsPlaceholder: 'Editable ingredient notes — confirm final recipe details before launch.',
-    image: '/images/products/brownies/classic-chocolate-fudge.jpg',
+   image: '/src/assets/images/classic_chocolate_fudge_brownie_1796640912256.jpg',
     featured: true,
     tag: 'Signature',
   },
