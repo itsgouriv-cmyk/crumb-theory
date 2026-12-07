@@ -604,7 +604,7 @@ export function CartDrawer({
                   aria-hidden="true"
                 />
                 <p className="text-xs font-semibold uppercase tracking-wider text-[#586A54] mb-1">
-                  Simulated Order #{confirmedOrder.orderNumber}
+                  Order #{confirmedOrder.orderNumber}
                 </p>
                 <h3 className="font-display text-2xl font-semibold text-[#2C1E16]">
                   Thank you, {confirmedOrder.details.customerName}
